@@ -1,0 +1,7 @@
+
+body{font-family:Arial;margin:0;padding:20px;background:#f7f7f7;}
+.container{max-width:900px;margin:auto;background:#fff;padding:20px;border-radius:10px;box-shadow:0 0 10px rgba(0,0,0,0.1);}
+h1{text-align:center;}
+.branch-img{width:100%;border-radius:10px;margin:15px 0;}
+a{color:#0077cc;text-decoration:none;font-size:18px;}
+.links ul{line-height:2;}
